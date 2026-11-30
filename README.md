@@ -1,8 +1,8 @@
 # BTC Race 24H — Dual-Mode Scalp Bot
 
-[![make.fun](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/c/btc-race-24h-20261130-0200?ref=wh5aaqez)
-[![rank](https://make.fun/belalharlos357-bot/btc-race-24h-20261130-0200/rank.svg)](https://make.fun/c/btc-race-24h-20261130-0200)
-[![reward](https://make.fun/belalharlos357-bot/btc-race-24h-20261130-0200/reward.svg)](https://make.fun/c/btc-race-24h-20261130-0200)
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/belalharlos357-bot/btc-race-24h-20261130-0200/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/belalharlos357-bot/btc-race-24h-20261130-0200/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 
 Entry for the [BTC scalp race on 1-minute bars](https://make.fun/c/btc-race-24h-20261130-0200?ref=wh5aaqez) (make.fun): race a trading bot live for 24 hours on cbBTC/USDC, starting from 1,000 USDC of paper money. Simulation only — no real money is traded.
 
